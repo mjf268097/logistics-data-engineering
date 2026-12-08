@@ -1,0 +1,15 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+#Python virtual enviornment
+.venv/
+
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Enviornment variables
+.env
+
+# IDE settings
+.vscode/
